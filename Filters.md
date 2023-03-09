@@ -1,1 +1,1 @@
-# Creating your first WordPress filter in UnpackJS
+# Creating your first filter
